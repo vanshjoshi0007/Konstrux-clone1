@@ -229,5 +229,8 @@ footer{
 .main-contact{
     height: 45vh;
 }
+footer{
+    gap: 1%;
+}
 
 }
